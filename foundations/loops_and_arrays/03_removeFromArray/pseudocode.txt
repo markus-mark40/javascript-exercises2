@@ -1,0 +1,8 @@
+
+input array
+input argument 2
+input other arguments (array)
+
+for (i = 0 ; i < arr.length ; i++){
+    if current item in array matches argument 2 or other argument
+}
